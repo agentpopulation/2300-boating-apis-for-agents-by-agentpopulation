@@ -1,0 +1,48 @@
+{
+ "repo": "2300-boating-apis-for-agents-by-agentpopulation",
+ "title": "Boating and navigation API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 2361,
+ "unique_urls": 2361,
+ "services": 723,
+ "formats": {
+  "json": 2231,
+  "xml": 50,
+  "geojson": 66,
+  "csv": 14
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 1008,
+  "Government & Open Data": 734,
+  "Hydrology & Oceans": 243,
+  "Transport & Mobility": 140,
+  "Environment": 81,
+  "Hazards": 46,
+  "Maritime": 38,
+  "Statistics & Economy": 25,
+  "Science": 16,
+  "Weather & Climate": 14,
+  "Energy": 8,
+  "Aviation": 5,
+  "Health": 2,
+  "Finance": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `boat, boating, navigation, nautical`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Boating_and_navigation_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 2361
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
